@@ -149,7 +149,10 @@ The goal of SENTINEL AI is to demonstrate defensive techniques for securing LLM-
 **Team Git Happens**
 
 - Nashra Khan
-- Krishty
+- Syna Shah
+- Nehal Thakur
+- Mrunmayee Mhatre
+- Krishty Patel
 
 ---
 
